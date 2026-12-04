@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/tahady-el-shilla/sw.js', { scope: '/tahady-el-shilla/' })})}
